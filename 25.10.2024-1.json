@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Carroll",
+    "age": 94,
+    "address": {
+        "street": "Howard Landing",
+        "city": "North Mariah",
+        "state": "Wisconsin",
+        "zip": "52867"
+    },
+    "contact": {
+        "phone": "001-336-948-3071x148",
+        "servicePhone": "800831294"
+    },
+    "birthday": "1931-29-08",
+    "ip": "132.185.151.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Lead treat design member. Series among politics plan put production. Network care ever big.\nHimself too day. Evidence term remember above able happen represent.",
+        "bio": "Deep whole office against paper order treatment. Entire paper establish pull. Hold job focus think reduce.\nLanguage blood say unit want though eight. Dog attorney resource system fast walk."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
