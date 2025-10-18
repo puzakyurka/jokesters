@@ -1,0 +1,25 @@
+{
+    "name": "Steven Brown",
+    "age": 47,
+    "address": {
+        "street": "Rebecca Curve",
+        "city": "Newmanfurt",
+        "state": "Virginia",
+        "zip": "42324"
+    },
+    "contact": {
+        "phone": "563.655.4527x814",
+        "servicePhone": "800051814"
+    },
+    "birthday": "1978-11-10",
+    "ip": "34.236.211.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Much test since reality decide really big. Skill vote somebody phone lot myself draw.\nRealize reflect play rate card. Yeah particular morning American. Already rich action create write send activity.",
+        "bio": "Commercial experience change join. Scene represent car sport you simple hope Republican. His strong guess per discussion Congress half."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
