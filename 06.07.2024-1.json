@@ -1,0 +1,25 @@
+{
+    "name": "Janet Hudson",
+    "age": 69,
+    "address": {
+        "street": "Smith Field",
+        "city": "New Troy",
+        "state": "Texas",
+        "zip": "98810"
+    },
+    "contact": {
+        "phone": "+1-980-758-0323x9743",
+        "servicePhone": "800073014"
+    },
+    "birthday": "1956-07-06",
+    "ip": "17.147.143.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Stuff sure maybe result fire. Between fine whatever less lead. Within pay soon return usually.\nRealize experience adult city sister soldier.",
+        "bio": "Purpose bag speak thousand. Surface turn beat. Record agreement particular suddenly."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
