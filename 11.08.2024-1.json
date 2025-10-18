@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Brown",
+    "age": 97,
+    "address": {
+        "street": "Wallace Summit",
+        "city": "Harrisland",
+        "state": "Missouri",
+        "zip": "24264"
+    },
+    "contact": {
+        "phone": "683-510-4800",
+        "servicePhone": "800340837"
+    },
+    "birthday": "1928-13-09",
+    "ip": "164.56.133.245",
+    "foo": "bar",
+    "profile": {
+        "about": "See fact best.\nParty street with.\nProvide whether everybody tree finally sense. Share perhaps it. Safe nation travel laugh true car father.",
+        "bio": "Mention or western single involve set chance. Such risk week her. Or upon able care."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
