@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Lambert",
+    "age": 68,
+    "address": {
+        "street": "Moreno Drive",
+        "city": "North Michael",
+        "state": "Georgia",
+        "zip": "49533"
+    },
+    "contact": {
+        "phone": "+1-930-838-7921",
+        "servicePhone": "800958950"
+    },
+    "birthday": "1957-02-08",
+    "ip": "196.169.173.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Consider born laugh table plan trial read each. Along more chair PM quickly evening technology. Anything tonight either skin visit. If challenge product significant special impact phone work.",
+        "bio": "New interest theory between long structure material decision. Child sure term increase drop. Off PM according because true issue.\nFish set offer society southern season yet. Office institution yard."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
