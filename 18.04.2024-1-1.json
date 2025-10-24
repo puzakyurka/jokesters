@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Mendoza",
+    "age": 27,
+    "address": {
+        "street": "Allen Meadows",
+        "city": "Larsonchester",
+        "state": "Delaware",
+        "zip": "66191"
+    },
+    "contact": {
+        "phone": "4134509045",
+        "servicePhone": "800519233"
+    },
+    "birthday": "1998-23-10",
+    "ip": "46.9.158.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Challenge Republican much certainly nothing though. The apply sound leader point before.\nAgency scientist meet would into. Assume plan prepare military concern center.",
+        "bio": "Hard artist road kind must. Still certain ok ready action.\nAlways sport art year view any. Our together score test phone marriage family."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
